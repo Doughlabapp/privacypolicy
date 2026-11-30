@@ -1,373 +1,128 @@
-<!-- /index.html -->
 <!DOCTYPE html>
 <html lang="pl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Polityka prywatności aplikacji DoughLab.">
-  <title>DoughLab — Polityka prywatności</title>
-
+  <meta name="description" content="Polityka prywatności aplikacji DoughLab / DoughLab privacy policy.">
+  <title>DoughLab — Polityka prywatności / Privacy policy</title>
   <style>
-    :root {
-      --background: #0c0f12;
-      --surface: #15191d;
-      --text: #f2eee4;
-      --muted: #aaa79f;
-      --accent: #e2ae5c;
-      --border: #292e33;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--text);
-      font-family:
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        Roboto,
-        Helvetica,
-        Arial,
-        sans-serif;
-      line-height: 1.7;
-    }
-
-    .container {
-      width: min(900px, calc(100% - 40px));
-      margin: 0 auto;
-      padding: 60px 0 80px;
-    }
-
-    header {
-      margin-bottom: 48px;
-      text-align: center;
-    }
-
-    .brand {
-      display: inline-block;
-      margin-bottom: 18px;
-      color: var(--accent);
-      font-size: 42px;
-      font-weight: 800;
-      letter-spacing: -1.5px;
-    }
-
-    h1 {
-      margin: 0 0 12px;
-      font-size: clamp(30px, 5vw, 44px);
-      line-height: 1.15;
-    }
-
-    .updated {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    section {
-      margin: 24px 0;
-      padding: 28px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-    }
-
-    h2 {
-      margin-top: 0;
-      color: var(--accent);
-      font-size: 22px;
-    }
-
-    p:last-child,
-    ul:last-child {
-      margin-bottom: 0;
-    }
-
-    ul {
-      padding-left: 24px;
-    }
-
-    a {
-      color: var(--accent);
-    }
-
-    footer {
-      margin-top: 50px;
-      color: var(--muted);
-      text-align: center;
-      font-size: 14px;
-    }
-
-    .creator {
-      margin-top: 8px;
-      color: var(--text);
-    }
-
-    @media (max-width: 600px) {
-      .container {
-        width: min(100% - 24px, 900px);
-        padding-top: 36px;
-      }
-
-      section {
-        padding: 22px;
-        border-radius: 14px;
-      }
-
-      .brand {
-        font-size: 36px;
-      }
-    }
+    :root { --bg: #F4F5F1; --surface: #FFFFFF; --ink: #23261F; --muted: #5F6359; --accent: #D3311E; --line: #DADDD3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.65; }
+    .container { width: min(780px, calc(100% - 40px)); margin: 0 auto; padding: 56px 0 80px; }
+    header { margin-bottom: 36px; }
+    .brand { color: var(--accent); font-weight: 800; font-size: 30px; letter-spacing: -0.5px; }
+    h1 { margin: 6px 0 8px; font-size: clamp(28px, 5vw, 40px); line-height: 1.15; }
+    .updated, .lang { color: var(--muted); font-size: 15px; }
+    .lang a { color: var(--accent); }
+    section { margin: 28px 0; padding-top: 20px; border-top: 1px solid var(--line); }
+    h2 { margin: 0 0 8px; font-size: 21px; }
+    ul { padding-left: 22px; }
+    a { color: var(--accent); }
+    footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+    hr.big { border: 0; border-top: 3px solid var(--ink); margin: 64px 0 24px; }
   </style>
 </head>
-
 <body>
-  <main class="container">
-    <header>
-      <div class="brand">DoughLab</div>
-      <h1>Polityka prywatności</h1>
-      <div class="updated">Ostatnia aktualizacja: 17 września 2026 r.</div>
-    </header>
+<main class="container">
+  <header>
+    <div class="brand">DoughLab</div>
+    <h1>Polityka prywatności</h1>
+    <div class="updated">Ostatnia aktualizacja: 30 listopada 2026 r. (wersja aplikacji 3.0)</div>
+    <div class="lang"><a href="#en">English version below</a></div>
+  </header>
 
-    <section>
-      <h2>1. Informacje ogólne</h2>
+  <section>
+    <h2>1. Administrator</h2>
+    <p>Aplikacja mobilna DoughLab („Aplikacja”) służy do obliczania receptur ciasta na pizzę, planowania fermentacji i prowadzenia wypieku krok po kroku.</p>
+    <p>Administrator: <strong>Oskar Grzeskowiak</strong>, kontakt: <a href="mailto:doughlabapp@gmail.com">doughlabapp@gmail.com</a>.</p>
+  </section>
 
-      <p>
-        Niniejsza Polityka prywatności opisuje sposób przetwarzania informacji
-        w aplikacji mobilnej DoughLab („Aplikacja”).
-      </p>
+  <section>
+    <h2>2. Dane zapisywane tylko na Twoim telefonie</h2>
+    <p>Aplikacja nie wymaga konta. Na urządzeniu, w pamięci Aplikacji, zapisujemy:</p>
+    <ul>
+      <li>receptury, ustawienia i wybrany język,</li>
+      <li>dziennik wypieków: oceny, notatki i <strong>zdjęcia</strong>, które sam wybierzesz z galerii (kopia trafia do prywatnego folderu Aplikacji),</li>
+      <li>aktywny proces wypieku oraz plany „pizza party” i listy zakupów (wersja Pro).</li>
+    </ul>
+    <p>Tych danych nie wysyłamy na żaden serwer. Usuniesz je w Aplikacji (Więcej → Dane → Wyczyść wszystkie dane), przez wyczyszczenie danych Aplikacji w ustawieniach telefonu albo jej odinstalowanie. Kopia zapasowa (wersja Pro) to plik, który sam zapisujesz lub udostępniasz — bez zdjęć.</p>
+  </section>
 
-      <p>
-        DoughLab jest aplikacją służącą do obliczania receptur ciasta na pizzę
-        oraz planowania procesu fermentacji i przygotowania pizzy.
-      </p>
+  <section>
+    <h2>3. Powiadomienia</h2>
+    <p>Powiadomienia o końcu etapów fermentacji są planowane lokalnie na telefonie. Nie używamy powiadomień push ani serwera do ich wysyłania.</p>
+  </section>
 
-      <p>
-        Administratorem danych związanych z Aplikacją jest:
-      </p>
+  <section>
+    <h2>4. Reklamy (wersja darmowa)</h2>
+    <p>Wersja darmowa wyświetla reklamę pełnoekranową po rozpoczęciu wypieku. Reklamy dostarcza Google AdMob (Google LLC / Google Ireland Ltd.). AdMob może przetwarzać identyfikator reklamowy urządzenia, przybliżoną lokalizację wynikającą z adresu IP, informacje o urządzeniu, interakcjach z reklamą i diagnostyce — w celu wyświetlania, pomiaru reklam i zapobiegania oszustwom.</p>
+    <p>W regionach, gdzie jest to wymagane (m.in. EOG i Wielka Brytania), przed wyświetleniem reklam prosimy o zgodę przez formularz Google User Messaging Platform. Zgodę zmienisz w Aplikacji: Więcej → Prywatność i zgody reklamowe. Szczegóły: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">jak Google wykorzystuje dane</a>.</p>
+    <p>Przy aktywnej subskrypcji Pro Aplikacja nie uruchamia reklam ani usług AdMob.</p>
+  </section>
 
-      <p>
-        <strong>Oskar Grzeskowiak</strong>
-      </p>
+  <section>
+    <h2>5. Zakupy i DoughLab Pro</h2>
+    <p>Płatności obsługuje Google Play — nie widzimy danych Twojej karty. Do sprawdzania, czy masz aktywne Pro, używamy usługi RevenueCat (RevenueCat, Inc.), która otrzymuje anonimowy identyfikator użytkownika Aplikacji oraz historię zakupów DoughLab (produkt, data, status subskrypcji). Polityka RevenueCat: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">revenuecat.com/privacy</a>.</p>
+    <p>Subskrypcję anulujesz w Google Play (Płatności i subskrypcje).</p>
+  </section>
 
-      <p>
-        Kontakt w sprawach dotyczących prywatności:
-        <a href="mailto:doughlabapp@gmail.com">doughlabapp@gmail.com</a>
-      </p>
-    </section>
+  <section>
+    <h2>6. Uprawnienia</h2>
+    <ul>
+      <li>Powiadomienia — przypomnienia o etapach (możesz odmówić).</li>
+      <li>Zdjęcia wybierasz przez systemowy wybierak; Aplikacja nie korzysta z aparatu.</li>
+    </ul>
+  </section>
 
-    <section>
-      <h2>2. Jakie informacje przetwarza DoughLab</h2>
+  <section>
+    <h2>7. Dzieci</h2>
+    <p>Aplikacja nie jest skierowana do dzieci poniżej 13 roku życia i świadomie nie zbiera ich danych.</p>
+  </section>
 
-      <p>
-        DoughLab został zaprojektowany tak, aby podstawowe korzystanie
-        z kalkulatora nie wymagało tworzenia konta użytkownika.
-      </p>
+  <section>
+    <h2>8. Twoje prawa</h2>
+    <p>Zgodnie z RODO możesz żądać dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i wnieść sprzeciw, a także złożyć skargę do Prezesa UODO. Dane lokalne usuwasz sam w Aplikacji; w sprawie danych przetwarzanych przez Google AdMob lub RevenueCat napisz do nas albo skorzystaj z narzędzi tych dostawców.</p>
+  </section>
 
-      <p>
-        Dane receptur, ustawień i innych informacji wprowadzanych przez
-        użytkownika mogą być przechowywane lokalnie na urządzeniu użytkownika.
-      </p>
+  <section>
+    <h2>9. Zmiany</h2>
+    <p>Aktualna wersja polityki jest zawsze na tej stronie. O istotnych zmianach poinformujemy w opisie aktualizacji Aplikacji.</p>
+  </section>
 
-      <p>
-        W zależności od sposobu korzystania z Aplikacji mogą być zapisywane
-        między innymi:
-      </p>
+  <hr class="big" id="en">
 
-      <ul>
-        <li>parametry receptury;</li>
-        <li>liczba pizz i masa kulek;</li>
-        <li>czas oraz temperatura fermentacji;</li>
-        <li>ustawienia prefermentów;</li>
-        <li>zapisane receptury;</li>
-        <li>ustawienia aplikacji.</li>
-      </ul>
+  <header>
+    <h1>Privacy policy</h1>
+    <div class="updated">Last updated: 30 November 2026 (app version 3.0)</div>
+  </header>
 
-      <p>
-        DoughLab nie wymaga podawania imienia, nazwiska, numeru telefonu ani
-        adresu zamieszkania do korzystania z podstawowych funkcji Aplikacji.
-      </p>
-    </section>
+  <section>
+    <h2>1. Controller</h2>
+    <p>DoughLab (“the App”) is a pizza-dough calculator, fermentation planner and step-by-step bake timer. Controller: <strong>Oskar Grzeskowiak</strong>, contact: <a href="mailto:doughlabapp@gmail.com">doughlabapp@gmail.com</a>.</p>
+  </section>
+  <section>
+    <h2>2. Data that stays on your phone</h2>
+    <p>No account is needed. Recipes, settings, language, your bake journal (ratings, notes and <strong>photos</strong> you pick from your gallery, copied into the App’s private folder), the active bake and Pro pizza-party plans and shopping lists are stored on your device only and are never sent to our servers. Delete them in the App (More → Data → Clear all data), by clearing the App’s data in system settings, or by uninstalling. Pro backups are files you save or share yourself, without photos.</p>
+  </section>
+  <section>
+    <h2>3. Notifications</h2>
+    <p>Stage reminders are scheduled locally on the phone; no push service or server is used.</p>
+  </section>
+  <section>
+    <h2>4. Ads (free version)</h2>
+    <p>The free version shows a full-screen ad after you start a bake, served by Google AdMob. AdMob may process the advertising ID, approximate location derived from the IP address, device information, ad interactions and diagnostics to serve and measure ads and prevent fraud. Where required (e.g. EEA and UK) we ask for consent through Google’s User Messaging Platform; change it in the App under More → Privacy &amp; ad consent. See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses data</a>. With an active Pro subscription the App does not start AdMob at all.</p>
+  </section>
+  <section>
+    <h2>5. Purchases and DoughLab Pro</h2>
+    <p>Payments are handled by Google Play; we never see your card details. To check whether Pro is active we use RevenueCat (RevenueCat, Inc.), which receives an anonymous App user ID and your DoughLab purchase history (product, date, subscription status). See <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">revenuecat.com/privacy</a>. Cancel the subscription in Google Play.</p>
+  </section>
+  <section>
+    <h2>6. Permissions, children, your rights</h2>
+    <p>Notifications (optional). Photos are picked through the system picker; the camera is not used. The App is not directed at children under 13. Under the GDPR you may request access, rectification, erasure, restriction or object, and complain to your data-protection authority; contact us for data processed by AdMob or RevenueCat.</p>
+  </section>
 
-    <section>
-      <h2>3. Reklamy</h2>
-
-      <p>
-        DoughLab jest aplikacją bezpłatną i może wyświetlać reklamy.
-      </p>
-
-      <p>
-        Do obsługi reklam Aplikacja może korzystać z usług Google AdMob
-        świadczonych przez Google LLC.
-      </p>
-
-      <p>
-        Usługi reklamowe mogą przetwarzać informacje techniczne dotyczące
-        urządzenia oraz informacje wykorzystywane do wyświetlania i pomiaru
-        reklam, zgodnie z zasadami Google dotyczącymi reklam i prywatności.
-      </p>
-
-      <p>
-        W zależności od regionu użytkownika oraz jego ustawień prywatności
-        reklamy mogą być personalizowane lub niepersonalizowane.
-      </p>
-
-      <p>
-        Więcej informacji o sposobie przetwarzania danych przez Google można
-        znaleźć w
-        <a
-          href="https://policies.google.com/privacy"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Polityce prywatności Google
-        </a>.
-      </p>
-    </section>
-
-    <section>
-      <h2>4. Zgoda na wykorzystanie danych do reklam</h2>
-
-      <p>
-        W regionach, w których jest to wymagane, DoughLab może wyświetlać
-        użytkownikowi formularz dotyczący zgody na wykorzystanie informacji
-        do celów reklamowych.
-      </p>
-
-      <p>
-        Użytkownik może dokonać wyboru dotyczącego wykorzystania danych
-        zgodnie z opcjami dostępnymi w formularzu oraz ustawieniach prywatności.
-      </p>
-    </section>
-
-    <section>
-      <h2>5. Przechowywanie danych lokalnych</h2>
-
-      <p>
-        Informacje zapisane lokalnie przez Aplikację pozostają na urządzeniu
-        użytkownika, dopóki użytkownik lub system urządzenia ich nie usunie.
-      </p>
-
-      <p>
-        Odinstalowanie Aplikacji może spowodować usunięcie lokalnie
-        przechowywanych danych.
-      </p>
-    </section>
-
-    <section>
-      <h2>6. Dane techniczne</h2>
-
-      <p>
-        Podczas korzystania z usług zewnętrznych, takich jak usługi reklamowe,
-        mogą być przetwarzane informacje techniczne związane z urządzeniem,
-        aplikacją, systemem operacyjnym, adresem IP lub identyfikatorami
-        reklamowymi — w zakresie określonym przez dostawcę danej usługi
-        i obowiązujące przepisy.
-      </p>
-
-      <p>
-        DoughLab nie sprzedaje danych osobowych użytkowników.
-      </p>
-    </section>
-
-    <section>
-      <h2>7. Usługi zewnętrzne</h2>
-
-      <p>
-        Aplikacja może korzystać z usług dostawców zewnętrznych. Dostawcy
-        ci mogą przetwarzać informacje zgodnie z własnymi politykami
-        prywatności i warunkami świadczenia usług.
-      </p>
-
-      <p>
-        W szczególności może to obejmować:
-      </p>
-
-      <ul>
-        <li>Google AdMob — obsługa i pomiar reklam;</li>
-        <li>usługi Google Play — dystrybucja Aplikacji.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>8. Bezpieczeństwo</h2>
-
-      <p>
-        Podejmujemy rozsądne działania mające na celu ochronę informacji
-        przetwarzanych w związku z Aplikacją.
-      </p>
-
-      <p>
-        Należy jednak pamiętać, że żadna metoda elektronicznego przechowywania
-        ani transmisji danych nie gwarantuje absolutnego bezpieczeństwa.
-      </p>
-    </section>
-
-    <section>
-      <h2>9. Dzieci</h2>
-
-      <p>
-        DoughLab nie jest kierowany specjalnie do dzieci poniżej 13 roku życia.
-      </p>
-
-      <p>
-        Nie zamierzamy świadomie gromadzić danych osobowych dzieci za
-        pośrednictwem Aplikacji.
-      </p>
-    </section>
-
-    <section>
-      <h2>10. Prawa użytkownika</h2>
-
-      <p>
-        W zakresie przewidzianym przez obowiązujące przepisy użytkownik może
-        mieć prawo do dostępu do swoich danych, ich poprawienia, usunięcia,
-        ograniczenia przetwarzania, sprzeciwu wobec przetwarzania oraz innych
-        praw wynikających z przepisów o ochronie danych osobowych.
-      </p>
-
-      <p>
-        W przypadku pytań dotyczących prywatności można skontaktować się
-        pod adresem:
-        <a href="mailto:doughlabapp@gmail.com">doughlabapp@gmail.com</a>
-      </p>
-    </section>
-
-    <section>
-      <h2>11. Zmiany Polityki prywatności</h2>
-
-      <p>
-        Polityka prywatności może być okresowo aktualizowana, na przykład
-        w przypadku zmiany funkcji Aplikacji, wykorzystywanych usług lub
-        obowiązujących przepisów.
-      </p>
-
-      <p>
-        Aktualna wersja dokumentu będzie publikowana na tej stronie.
-      </p>
-    </section>
-
-    <section>
-      <h2>12. Kontakt</h2>
-
-      <p>
-        W sprawach związanych z prywatnością, danymi użytkownika lub
-        działaniem niniejszej Polityki prywatności skontaktuj się:
-      </p>
-
-      <p>
-        <strong>Oskar Grzeskowiak</strong><br>
-        <a href="mailto:doughlabapp@gmail.com">doughlabapp@gmail.com</a>
-      </p>
-    </section>
-
-    <footer>
-      <div>DoughLab</div>
-      <div class="creator">Created by Oskar Grzeskowiak</div>
-    </footer>
-  </main>
+  <footer>DoughLab · Oskar Grzeskowiak · <a href="mailto:doughlabapp@gmail.com">doughlabapp@gmail.com</a></footer>
+</main>
 </body>
 </html>
